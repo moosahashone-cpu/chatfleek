@@ -34,7 +34,7 @@ export default function RootLayout({
         <Navbar />
         {children}
 
-     <script async src="https://stagingbackend.chatfleek.com/api/widget/snippet.js?widgetKey=widget_6dd984ab-b9b5-4c83-b915-7ad5c9e15c99"/>
+     <script async src="https://stagingbackend.chatfleek.com/api/widget/snippet.js?widgetKey=widget_ea4b9366-5c4d-4cd4-a62d-86c1c7ae4e35"/>
 
 
        
